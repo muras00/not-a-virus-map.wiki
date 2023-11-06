@@ -1,6 +1,6 @@
 Welcome to the not-a-virus-map wiki!
 
-
+---------------------------------------------
 
 Group name: Drop table *
 
@@ -16,7 +16,7 @@ Igor Kanchukovskyi (@IgorGrey)
 
 Hamza Mohibe (@HamzaMohibe)
 
-
+----------------------------------------------------------------------------------------------------
 
 GitHub name: not-a-virus-map
 

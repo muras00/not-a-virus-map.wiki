@@ -30,6 +30,7 @@
 * Allocate tasks
 * Run site on http
 * Add SSL certs
+* Look into up time monitoring
 
 -------------------------------------------------------------------------
 

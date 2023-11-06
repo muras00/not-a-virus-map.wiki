@@ -1,11 +1,17 @@
 Group name: Drop table *
 
 Group members: 
+
 Harry Maynard (@4maynh59)
+
 Senju Murase (@jrykns)
+
 Dario Cruz (@dariocruz96)
+
 Igor Kanchukovskyi (@IgorGrey)
+
 Hamza Mohibe (@HamzaMohibe)
+
 
 GitHub name: not-a-virus-map
 

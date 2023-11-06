@@ -8,4 +8,4 @@ Front-End
 Android Studio
 
 Testing / Monitoring
---
+(Pending)

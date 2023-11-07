@@ -6,6 +6,7 @@ To comply with Assesment requirements regarding agile methodology adopted during
 * Presentation - Friday, 15 December 2023 16:00 DevOps - (https://learn.solent.ac.uk/mod/assign/view.php?id=3136581)
 
 ### How-to's 
+* Use of Kanban board (TODO: DISCUSS)
 * add links(markdown) to wiki pages
 
 ### Guidelines for writing good documentation and existing documents

@@ -1,5 +1,3 @@
-Team_Standards
-
 To comply with Assesment requirements regarding agile methodology adopted during the group project, following guide created to highlight key points for our development team rutines.
 
 ### Important dates and times on agreed shedules

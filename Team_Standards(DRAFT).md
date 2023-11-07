@@ -3,6 +3,7 @@ Team_Standards
 To comply with Assesment requirements regarding agile methodology adopted during the group project, following guide created to highlight key points for our development team rutines.
 
 ### Important dates and times on agreed shedules
+* Physical meetings - Thursdays 11am (yet to confirm)
 * Daily standup meetings 2pm - Discord
 * Presentation - Friday, 15 December 2023 16:00 DevOps - (https://learn.solent.ac.uk/mod/assign/view.php?id=3136581)
 

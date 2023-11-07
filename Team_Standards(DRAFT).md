@@ -12,3 +12,8 @@ To comply with Assesment requirements regarding agile methodology adopted during
 ### Guidelines for writing good documentation and existing documents
 * add info where and how to write documentation
 * add markdown links to existing pages
+
+### Sprints dates
+* 1
+* 2
+* 3

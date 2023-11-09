@@ -72,3 +72,16 @@
 * Edit wiki pages (home, tech specs, scrum, etc)
 * Weekly Discord meeting
 
+-------------------------------------------------------------------------
+
+7th week (Nov 6 - Nov 12)
+* Continue Android programming
+* Continue working on the build system
+* Set up Prometheus as a daemon
+* Look at website runtime errors
+* Prepare for presentation
+* Grant Azure access to all users
+* Create Azure SQL database
+* Connect Android app to database
+* Test API
+* Weekly Discord meeting

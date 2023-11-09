@@ -2,7 +2,7 @@ To comply with Assesment requirements regarding agile methodology adopted during
 
 ### Important dates and times on agreed shedules
 * Weekly physical meetings - Thursdays 11am (yet to confirm)
-* Daily standup meetings 2pm - Discord
+* Daily standup meetings 2pm exept Thursdays - Discord
 * Presentation deadline - Friday, 15 December 2023 16:00 DevOps - (https://learn.solent.ac.uk/mod/assign/view.php?id=3136581)
 
 ### How-to's 

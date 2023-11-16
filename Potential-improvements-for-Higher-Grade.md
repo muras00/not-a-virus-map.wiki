@@ -1,0 +1,1 @@
+- Upgrade security rules for DB (public con-> private endpoint)

@@ -1,1 +1,2 @@
 - Upgrade security rules for DB (public con-> private endpoint)
+- Convert Wiki to Hugo project and host that

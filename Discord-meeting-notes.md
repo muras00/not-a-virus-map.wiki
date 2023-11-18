@@ -19,3 +19,8 @@ Nov 15 (7 pm to 2 am meeting)
 3. continued programming on the Android app (UI, methods, 
 classes, API access - implementation of Retrofit on gradle)
 4. discussed metadata handling
+---------------------------------------------------------------------------------------------------
+Nov 18 (4:30 pm meeting)
+1. went over API codes
+2. tested API (Swagger) on the server (defect and needs fix)
+3. tested API connection from the Android app via localhost

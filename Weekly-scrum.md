@@ -26,7 +26,7 @@
 * Continue coding API - convert PHP to Java (Swagger)
 * Continue Android programming - implement OSMdroid
 * Project plan
-* Prepare for presentation/demonstration (server, app)
+* Prepare for demonstration in class (server, app)
 * Allocate tasks
 * Run site on http
 * Add SSL certs
@@ -79,9 +79,23 @@
 * Continue working on the build system
 * Set up Prometheus as a daemon
 * Look at website runtime errors
-* Prepare for presentation
+* Prepare for presentation video
 * Grant Azure access to all users
 * Create Azure SQL database
-* Connect Android app to database
 * Test API
+* Weekly Discord meeting
+
+-------------------------------------------------------------------------
+
+8th week (Nov 13 - Nov 19)
+* Continue Android programming
+* Continue working on the build system
+* Continue to prepare for the presentation video
+* Project plan
+* Prepare for demonstration in class
+* Allocate tasks
+* Implement CRUD API
+* Test API with Android app
+* Add and edit wiki pages
+* Look into GDPR
 * Weekly Discord meeting

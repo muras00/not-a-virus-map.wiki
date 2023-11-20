@@ -98,3 +98,8 @@
 * Test API with Android app
 * Add and edit wiki pages
 * Weekly Discord meeting
+
+-------------------------------------------------------------------------
+
+9th week (Nov 20 - Nov 26)
+this week's goal: to be done with environment settings

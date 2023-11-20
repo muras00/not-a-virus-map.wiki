@@ -11,7 +11,7 @@ Nov 8 (2 pm meeting)
 ---------------------------------------------------------------------------------------------------
 Nov 14 (2 pm meeting)
 1. updated each other on what we did over the weekend (worked on the build system, 
-looked further into API, outlined the presentation video)
+looked further into API, made an outline for the presentation video)
 ---------------------------------------------------------------------------------------------------
 Nov 15 (7 pm to 2 am meeting)
 1. created Azure database

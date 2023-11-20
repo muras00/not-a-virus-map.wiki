@@ -97,5 +97,4 @@
 * Implement CRUD API
 * Test API with Android app
 * Add and edit wiki pages
-* Look into GDPR
 * Weekly Discord meeting

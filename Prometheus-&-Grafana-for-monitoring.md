@@ -27,3 +27,31 @@ scrape_configs:
   - job_name: 'your-app'
     static_configs:
       - targets: ['your-app-url:your-app-port']
+
+## Grafana
+
+### What is Grafana?
+
+[Grafana](https://grafana.com/) is an open-source platform for monitoring and observability. It provides a customizable and feature-rich interface for visualizing metrics from various data sources, including Prometheus.
+
+### Setting Up Grafana
+
+To set up Grafana:
+
+1. Install Grafana on a server or use a cloud-hosted Grafana service.
+2. Add Prometheus as a data source in Grafana.
+3. Create dashboards to visualize key metrics.
+
+### Grafana Dashboards
+
+Our Grafana dashboards are tailored to provide insights into critical metrics, including response times, error rates, and resource utilization. Access our Grafana dashboard [here](http://grafana-url).
+
+## Integration with Azure
+
+### Azure Monitor
+
+Integrate Prometheus with Azure Monitor to leverage Azure's native monitoring capabilities. This includes insights into the health and performance of Azure resources.
+
+### Azure Alerts
+
+Set up Azure Alerts to receive notifications based on predefined conditions. This enhances our ability to respond proactively to potential issues.

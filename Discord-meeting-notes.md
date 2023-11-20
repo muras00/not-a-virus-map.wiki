@@ -24,3 +24,8 @@ Nov 18 (4:30 pm meeting)
 1. went over API codes
 2. tested API (Swagger) on the server (defect and needs fix)
 3. tested API connection from the Android app via localhost
+---------------------------------------------------------------------------------------------------
+Nov 20 (2 pm meeting)
+1. reviewed and approved three pull requests
+2. talked about weekly goals and the new sprint schedule
+(this week's goal: to be done with environment settings)

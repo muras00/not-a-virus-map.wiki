@@ -16,8 +16,6 @@ Prometheus follows a pull-based model, where it scrapes metrics from various tar
 
 The configuration of Prometheus is defined in a YAML file (`prometheus.yml`). This file specifies the targets to scrape, the intervals, and other settings.
 
-Here is an example of a basic `prometheus.yml` configuration:
-
 
 
 

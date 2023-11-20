@@ -1,4 +1,4 @@
-Discord meeting - every day at 2 pm
+Discord meeting - every day at 2 pm except on Thursdays
 
 Nov 7 (2 pm meeting)
 1. updated each other on what we did (wiki update, API, reorganized Kanban board) 

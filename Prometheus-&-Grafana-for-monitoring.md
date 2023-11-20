@@ -18,15 +18,7 @@ The configuration of Prometheus is defined in a YAML file (`prometheus.yml`). Th
 
 Here is an example of a basic `prometheus.yml` configuration:
 
-```yaml
-global:
-  scrape_interval:     15s
-  evaluation_interval: 15s
 
-scrape_configs:
-  - job_name: 'your-app'
-    static_configs:
-      - targets: ['your-app-url:your-app-port'] ```
 
 
 ## Grafana

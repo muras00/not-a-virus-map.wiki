@@ -30,7 +30,7 @@ scrape_configs:
     # scheme defaults to 'http'.
 
     static_configs:
-      - targets: ['com619-devops.uksouth.cloudapp.azure.com/'] 
+      - targets: ['20.117.224.131:9090'] 
 ```
 
 ## Grafana

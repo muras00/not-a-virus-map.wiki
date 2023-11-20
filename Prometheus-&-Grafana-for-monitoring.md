@@ -26,7 +26,7 @@ global:
 scrape_configs:
   - job_name: 'your-app'
     static_configs:
-      - targets: ['your-app-url:your-app-port'].
+      - targets: ['your-app-url:your-app-port'] ```
 
 
 ## Grafana

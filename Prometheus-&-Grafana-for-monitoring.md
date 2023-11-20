@@ -15,22 +15,25 @@ Prometheus follows a pull-based model, where it scrapes metrics from various tar
 ### Prometheus Configuration
 
 The configuration of Prometheus is defined in a YAML file (`prometheus.yml`). This file specifies the targets to scrape, the intervals, and other settings.
-Here is an example of a basic `prometheus.yml` configuration:
 
-```yaml
+Our `prometheus.yml` configuration:
+
+```
 global:
   scrape_interval:     15s
   evaluation_interval: 15s
 
 scrape_configs:
-  - job_name: 'your-app'
+  - job_name: 'com619-devops'
+    
+    # metrics_path defaults to '/metrics'
+    # scheme defaults to 'http'.
+
     static_configs:
-      - targets: ['your-app-url:your-app-port']
+      - targets: ['com619-devops.uksouth.cloudapp.azure.com/'] 
+```
 
-
-
-
-### Grafana
+## Grafana
 
 ### What is Grafana?
 
@@ -46,7 +49,7 @@ To set up Grafana:
 
 ### Grafana Dashboards
 
-Our Grafana dashboards are tailored to provide insights into critical metrics, including response times, error rates, and resource utilization. Access our Grafana dashboard [here](http://grafana-url).
+Our Grafana dashboards are tailored to provide insights into critical metrics, including response times, error rates, and resource utilization.
 
 ## Integration with Azure
 

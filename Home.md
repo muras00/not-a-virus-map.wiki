@@ -31,3 +31,5 @@ GitHub project (Kanban board) - 3rd sprint: https://github.com/orgs/jrykns-org/p
 GitHub wiki: https://github.com/jrykns-org/not-a-virus-map/wiki
 
 Server URL: https://com619-devops.uksouth.cloudapp.azure.com
+
+Server wiki: https://com619-devops.uksouth.cloudapp.azure.com/wiki/

@@ -14,6 +14,6 @@ To comply with Assesment requirements regarding agile methodology adopted during
 * add markdown links to existing pages
 
 ### Sprints dates
-* 1
-* 2
-* 3
+* 1st sprint - Sep 25 to Oct 29
+* 2nd sprint - Oct 30 to Nov 19
+* 3rd sprint - Nov 20 to Dec 15

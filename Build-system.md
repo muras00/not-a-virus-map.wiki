@@ -1,6 +1,6 @@
 Adjustments made in terms of security practices, error handling, and optimizations in the revised GitHub Actions workflow for deploying to an Azure VM.
 
-### Security Practices:
+### Security Practices
 
 1. **Secure Handling of SSH Key**
    - The SSH key is now stored in a GitHub secret (`AZURE_VM_SSH_KEY`) and is retrieved within the workflow using `${{ secrets.AZURE_VM_SSH_KEY }}`.
@@ -12,7 +12,7 @@ Adjustments made in terms of security practices, error handling, and optimizatio
 3. **Known Hosts Verification**
    - The script uses `ssh-keyscan` to fetch the Azure VM's public key and adds it to the `known_hosts` file to avoid potential Man-in-the-Middle (MitM) attacks.
 
-### Error Handling:
+### Error Handling
 
 1. **Explicit Branch Reset:**
    - When the repository exists locally (`$GITHUB_REPO_PATH/.git`), the script fetches the latest changes and resets to the remote branch (`git fetch`, `git reset --hard origin/$GITHUB_BRANCH`).
@@ -21,7 +21,7 @@ Adjustments made in terms of security practices, error handling, and optimizatio
 2. **Validation of Git Repository:**
    - Checks whether the directory contains a Git repository (`$GITHUB_REPO_PATH/.git`) rather than solely checking for directory existence. This helps prevent errors during cloning or pulling operations.
 
-### Optimizations:
+### Optimizations
 
 1. **SSH Key Handling:**
    - The SSH key is directly read from the GitHub secret without additional encoding or parsing steps, simplifying the script.

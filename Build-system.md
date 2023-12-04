@@ -2,14 +2,14 @@ Adjustments made in terms of security practices, error handling, and optimizatio
 
 ### Security Practices:
 
-1. **Secure Handling of SSH Key:**
+1. **Secure Handling of SSH Key**
    - The SSH key is now stored in a GitHub secret (`AZURE_VM_SSH_KEY`) and is retrieved within the workflow using `${{ secrets.AZURE_VM_SSH_KEY }}`.
    - The SSH key is written to a file (`~/.ssh/id_rsa`) within the runner environment to avoid exposing it directly in the script.
 
-2. **Restricting SSH Key Permissions:**
+2. **Restricting SSH Key Permissions**
    - The permissions for the SSH key file (`~/.ssh/id_rsa`) are set to be read-only for the owner (`chmod 600 ~/.ssh/id_rsa`), enhancing security by limiting access to the key.
 
-3. **Known Hosts Verification:**
+3. **Known Hosts Verification**
    - The script uses `ssh-keyscan` to fetch the Azure VM's public key and adds it to the `known_hosts` file to avoid potential Man-in-the-Middle (MitM) attacks.
 
 ### Error Handling:

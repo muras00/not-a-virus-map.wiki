@@ -18,4 +18,4 @@ What should be talked about in individual portion of the video:
 5. Their opinion on the overall workflow of the project AS A TEAM ***
 6. What they could have done differently, if they were to start over ***
 7. If there are features that they attempted to achieve, 
-but was not able to, elaborate why it was not possible
+but was not able to, elaborate why it was not possible (refer to "Potential improvements ..." under wiki)

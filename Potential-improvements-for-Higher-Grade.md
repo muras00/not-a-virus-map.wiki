@@ -1,2 +1,4 @@
 - Upgrade security rules for DB (public con-> private endpoint)
 - Update the state of the Android app every time the app is opened on a physical device
+- Fix build system error
+- Set up external database

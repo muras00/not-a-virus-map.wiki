@@ -4,9 +4,10 @@
 4. User login
 5. User logout
 6. Return user session
-7. User registration
-8. Delete user (admin)
-9. Remove map points (admin)
-10. Display media files
-11. Upload media files
-12. Internationalization
+7. Return user type (user vs admin)
+8. User registration
+9. Delete user (admin)
+10. Remove map points (admin)
+11. Display media files
+12. Upload media files
+13. Internationalization

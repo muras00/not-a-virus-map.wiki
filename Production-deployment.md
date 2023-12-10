@@ -1,3 +1,11 @@
+###  Considerations:
+Use Case: Choose the deployment tool based on your specific use case and technology stack. Jetty is more suited for deploying Java-based web applications, while Git Actions is a versatile CI/CD tool for various types of applications.
+Complexity: Jetty might involve more configuration and setup compared to using Git Actions, which is a managed CI/CD service.
+Integration: Git Actions integrates seamlessly with GitHub repositories, allowing you to trigger deployments based on repository events. Jetty, on the other hand, requires server-level configuration and management.
+Scalability: Jetty can handle high loads and is suitable for scalable deployments, while Git Actions provides scalable CI/CD workflows but isn't a server or application container itself.
+Ultimately, the choice between Git Actions and Jetty (or similar tools) depends on your application's technology stack, deployment requirements, scalability needs, and familiarity with the tools. In some cases, you might even use both in conjunction—for instance, using Git Actions for CI/CD processes and Jetty for hosting the deployed application.
+
+
 Adjustments made in terms of security practices, error handling, and optimizations in the revised GitHub Actions workflow for deploying to an Azure VM.
 
 ### Security Practices

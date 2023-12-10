@@ -26,7 +26,7 @@ Adjustments made in terms of security practices, error handling, and optimizatio
 1. **SSH Key Handling:**
    - The SSH key is directly read from the GitHub secret without additional encoding or parsing steps, simplifying the script.
 
-2. **Reduced Redundant Commands:**
+2. **Reduced Redundant Commands (Recommended alternative):**
    - Optimized the git commands to fetch the latest changes and reset the branch, reducing redundancy and potentially speeding up the deployment process.
 
 3. **Known Hosts Update:**

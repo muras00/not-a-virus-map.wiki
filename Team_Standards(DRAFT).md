@@ -8,6 +8,7 @@ To comply with Assesment requirements regarding agile methodology adopted during
 ### How-to's 
 * Use of Kanban board (TODO: DISCUSS)
 * add links(markdown) to wiki pages
+* https://github.com/jrykns-org/not-a-virus-map/wiki/Code-Review-System
 
 ### Guidelines for writing good documentation and existing documents
 * add info where and how to write documentation

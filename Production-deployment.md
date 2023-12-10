@@ -25,7 +25,7 @@ Adjustments made in terms of security practices, error handling, and optimizatio
 
 ### Error Handling
 
-1. **Explicit Branch Reset:**
+1. **Explicit Branch Reset(Recommended):**
    - When the repository exists locally (`$GITHUB_REPO_PATH/.git`), the script fetches the latest changes and resets to the remote branch (`git fetch`, `git reset --hard origin/$GITHUB_BRANCH`).
    - This approach ensures a clean state for the specified branch, reducing potential conflicts during deployments.
 
@@ -37,7 +37,7 @@ Adjustments made in terms of security practices, error handling, and optimizatio
 1. **SSH Key Handling:**
    - The SSH key is directly read from the GitHub secret without additional encoding or parsing steps, simplifying the script.
 
-2. **Reduced Redundant Commands (Recommended alternative):**
+2. **Reduced Redundant Commands (Recommended):**
    - Optimized the git commands to fetch the latest changes and reset the branch, reducing redundancy and potentially speeding up the deployment process.
 
 3. **Known Hosts Update:**

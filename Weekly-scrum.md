@@ -103,3 +103,18 @@
 
 9th week (Nov 20 - Nov 26)
 this week's goal: to be done with environment settings
+
+-------------------------------------------------------------------------
+
+10th week (Nov 27 - Dec 3)
+this week's goal: to be done with the application
+
+-------------------------------------------------------------------------
+
+11th week (Dec 4 - Dec 10)
+this week's goal: focus on testing / monitoring and documentation
+
+-------------------------------------------------------------------------
+
+12th - final week (Dec 11 - Dec 15)
+this week's goal: work on presentation video

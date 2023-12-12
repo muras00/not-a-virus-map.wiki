@@ -3,7 +3,7 @@ minimum video length: 15 minutes
 How the video is divided: 
 1. Recorded demonstration of the project (server, web app, android app, testing/monitoring)
 2. Recorded explanation per person on how they have contributed to the project 
-(powerpoint slide in the background for visualization)
+(powerpoint slide in the background for visualization) - 2.5 minutes per person
 --------------------------------------------------------------
 What is included in the powerpoint slides: 
 1. What each person has done (in bullet points)

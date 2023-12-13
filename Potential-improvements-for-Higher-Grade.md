@@ -2,3 +2,4 @@
 - Save the session every time the Android app is opened on a device
 - Fix build system error
 - Set up an external database
+- Re-organize database schema (create a separate table for media (blob) files)

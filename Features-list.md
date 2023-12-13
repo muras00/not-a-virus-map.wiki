@@ -11,3 +11,4 @@
 11. Display media files
 12. Upload media files
 13. Internationalization
+14. GDPR policy

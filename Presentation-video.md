@@ -10,12 +10,16 @@ What is included in the powerpoint slides:
 2. Visualization appropriate to the theme 
 (Diagrams, code snippets, etc.)
 -----------------------------------------------------------------------
+What should be talked about in the demonstration: 
+1. Which of the features (application requirements) were achieved / fulfilled ***
+2. Implemented technologies (software, programming language, etc.)
+3. If there are features that they attempted to achieve, 
+but were not able to, elaborate on why it was not possible 
+(refer to "Potential improvements ..." under wiki)
+-----------------------------------------------------------------------
 What should be talked about in individual portion of the video: 
 1. Their role in the team
-2. Briefly mention what they did each sprint
-3. The technology they implemented (software, programming language, etc.)
-4. Any difficulties they experienced and how they overcame it
-5. Their opinion on the overall workflow of the project AS A TEAM ***
-6. What they could have done differently, if they were to start over ***
-7. If there are features that they attempted to achieve, 
-but was not able to, elaborate why it was not possible (refer to "Potential improvements ..." under wiki)
+2. Briefly talk about their achievements (during the project or for each sprint)
+3. Any difficulties they experienced and how they overcame it
+4. Their opinion on the overall workflow of the project AS A TEAM ***
+5. What they could have done differently if they were to start over ***

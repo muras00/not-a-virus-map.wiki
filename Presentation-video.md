@@ -8,7 +8,7 @@ How the video is divided:
 What is included in the powerpoint slides: 
 1. What each person has done (in bullet points)
 2. Visualization appropriate to the theme 
-(Diagram, code snippets, screenshot of the UI, sample images, concept images)
+(Diagrams, code snippets, etc.)
 -----------------------------------------------------------------------
 What should be talked about in individual portion of the video: 
 1. Their role in the team

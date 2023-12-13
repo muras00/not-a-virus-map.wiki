@@ -23,6 +23,12 @@ Front-End
 
 ----------------------------
 
+Database
+
+MySQL
+
+----------------------------
+
 Testing / Monitoring
 
 Selenium / Prometheus

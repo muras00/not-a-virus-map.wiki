@@ -11,15 +11,24 @@ API
 
 Swagger
 
+- Programming language: Java
+
 -------------------------
 
-Front-End
+Front-End (Android)
 
 - Android Studio (version 8.1.2)
 - Andriod compile Sdk 34 (API 34)
+- Programming language: Java
 - Android dependency: 
 1. osmdroid (version 6.1.17) - for mapview
 2. Retrofit (version 2.9.0) - for API connections
+
+-------------------------
+
+Front-End (Web App)
+
+- Programming language: JavaScript
 
 ----------------------------
 

@@ -20,17 +20,39 @@ Our `prometheus.yml` configuration:
 
 ```
 global:
-  scrape_interval:     15s
-  evaluation_interval: 15s
+  scrape_interval: 15s # Set the scrape interval to every 15 seconds. Default is every 1 minute.
+  evaluation_interval: 15s # Evaluate rules every 15 seconds. The default is every 1 minute.
+  # scrape_timeout is set to the global default (10s).
 
+# Alertmanager configuration
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets:
+          # - alertmanager:9093
+
+# Load rules once and periodically evaluate them according to the global 'evaluation_interval'.
+rule_files:
+  # - "first_rules.yml"
+  # - "second_rules.yml"
+
+# A scrape configuration containing exactly one endpoint to scrape:
+# Here it's Prometheus itself.
 scrape_configs:
-  - job_name: 'com619-devops'
-    
+  # The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: "com619-devops"
+
     # metrics_path defaults to '/metrics'
     # scheme defaults to 'http'.
 
     static_configs:
-      - targets: ['20.117.224.131:9090'] 
+            - targets: ["127.0.0.1:8080"]
+
+    metrics_path: /metrics/prometheus
+
+  - job_name: 'Sever stats'
+    static_configs:
+             - targets: ['127.0.0.1:9100']
 ```
 
 ## Grafana
@@ -43,20 +65,33 @@ scrape_configs:
 
 To set up Grafana:
 
-1. Install Grafana on a server or use a cloud-hosted Grafana service.
+1. Install Grafana on a server.
+```
+server {
+    listen 80;
+    server_name com619-devops.uksouth.cloudapp.azure.com;
+
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
+Grafana is accessible on: https://com619-devops.uksouth.cloudapp.azure.com/grafana.
+Authentification has been set up with username and password to access to Grafana.
+
 2. Add Prometheus as a data source in Grafana.
+![image](https://github.com/jrykns-org/not-a-virus-map/assets/91504148/b8eaf7d4-b32f-4f50-a60f-7719d742eb82)
+
 3. Create dashboards to visualize key metrics.
+
+![image](https://github.com/jrykns-org/not-a-virus-map/assets/91504148/6adba52c-9daf-4474-bc4e-c285a887ca85)
+
 
 ### Grafana Dashboards
 
 Our Grafana dashboards are tailored to provide insights into critical metrics, including response times, error rates, and resource utilization.
 
-## Integration with Azure
-
-### Azure Monitor
-
-Integrate Prometheus with Azure Monitor to leverage Azure's native monitoring capabilities. This includes insights into the health and performance of Azure resources.
-
-### Azure Alerts
-
-Set up Azure Alerts to receive notifications based on predefined conditions. This enhances our ability to respond proactively to potential issues.

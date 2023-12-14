@@ -40,14 +40,16 @@ The `pom.xml` file should includes the necessary dependencies for Selenium and a
    - Extract the downloaded zip file to a location on your machine.
 
 2. **Set System Property in Your Test Code:**
+
    ```
    System.setProperty("webdriver.chrome.driver", "path/to/chromedriver.exe");
-```
+   ```
 
 3. **Create WebDriver Instance:***
-```
-WebDriver driver = new ChromeDriver();
-```
+ 
+   ```
+   WebDriver driver = new ChromeDriver();
+   ```
 
 ## 3. Katalon Recorder Installation
 

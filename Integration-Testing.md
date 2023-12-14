@@ -15,7 +15,7 @@ Integration testing is a crucial phase in the software development life cycle th
 
 The `pom.xml` file should includes the necessary dependencies for Selenium and any other required libraries.
 
-```xml
+```
 <!-- Example dependencies for Selenium and WebDriver -->
 <dependencies>
     <dependency>
@@ -25,6 +25,8 @@ The `pom.xml` file should includes the necessary dependencies for Selenium and a
     </dependency>
     
 </dependencies>
+```
+
 
 ## 2. Selenium WebDriver Setup
 

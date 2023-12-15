@@ -33,3 +33,5 @@ GitHub wiki: https://github.com/jrykns-org/not-a-virus-map/wiki
 Server URL: https://com619-devops.uksouth.cloudapp.azure.com/home
 
 Server wiki: https://com619-devops.uksouth.cloudapp.azure.com/wiki/
+
+Wiki github site: https://hamzamohibe.github.io/

@@ -35,9 +35,11 @@ Front-End (Web App)
 Database
 
 MySQL
+Azure SQL Server
 
 ----------------------------
 
 Testing / Monitoring
 
-Selenium / Prometheus
+Selenium / Prometheus & Grafana
+Katalon Recorder (Selenium tests generator)

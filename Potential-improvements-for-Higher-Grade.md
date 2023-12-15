@@ -3,3 +3,4 @@
 - Fix build system error
 - Set up an external database
 - Re-organize database schema (create a separate table for media (blob) files)
+- Agile diagrams such as class diagrams to present a better overview

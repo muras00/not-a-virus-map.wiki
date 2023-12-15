@@ -7,4 +7,4 @@ password: user123123
 username: hamzamohibe
 password: hamzatest2
 
-Note: This page will be deleted after marking
+Note: This credentials will be deleted after marking

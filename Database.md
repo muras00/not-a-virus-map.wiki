@@ -1,5 +1,3 @@
-# Database 
-
 ## MySQL
 
 Our application utilizes MySQL as one of the primary database management systems. MySQL is an open-source relational database that provides a robust and scalable solution for storing and retrieving data.

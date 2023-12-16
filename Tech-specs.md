@@ -34,8 +34,9 @@ Front-End (Web App)
 
 Database
 
-MySQL
-Azure SQL Server
+- MySQL
+- Azure SQL Server
+- MySQL Workbench 
 
 ----------------------------
 

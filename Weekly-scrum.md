@@ -126,7 +126,7 @@ this week's goal: to be done with the application
 -------------------------------------------------------------------------
 
 11th week (Dec 4 - Dec 10)
-this week's goal: focus on testing/monitoring and documentation
+this week's goal: focus on testing / monitoring and documentation
 * Continue Android programming - optimizing UI, adjusting and testing features
 * Continue working on the build system - fix deployment error
 * Continue to prepare for the presentation video - create PowerPoint slides
@@ -146,5 +146,5 @@ this week's goal: work on a presentation video
 * Continue internationalization - implement in web app
 * Continue monitoring and testing - to implement the presentation video
 * Final GitHub project update
-* Final documentation/wiki update
+* Final documentation / wiki update
 * Submission

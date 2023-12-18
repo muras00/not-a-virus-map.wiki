@@ -28,9 +28,9 @@
 * Project plan
 * Prepare for demonstration in class (server, app)
 * Allocate tasks
-* Run site on http
+* Run site on HTTP
 * Add SSL certs
-* Look into up time monitoring
+* Look into up-time monitoring
 
 -------------------------------------------------------------------------
 
@@ -63,7 +63,7 @@
 
 6th week (Oct 30 - Nov 5)
 * Continue coding API
-* Continue Android programming
+* Continue Android programming - map view, API connection, geolocation
 * Continue working on the build system
 * Continue testing the review system on GitHub
 * Create a new GitHub project for the second sprint
@@ -75,11 +75,10 @@
 -------------------------------------------------------------------------
 
 7th week (Nov 6 - Nov 12)
-* Continue Android programming
+* Continue Android programming - map view, API connection, geolocation
 * Continue working on the build system
 * Set up Prometheus as a daemon
 * Look at website runtime errors
-* Prepare for presentation video
 * Grant Azure access to all users
 * Create Azure SQL database
 * Test API
@@ -88,9 +87,8 @@
 -------------------------------------------------------------------------
 
 8th week (Nov 13 - Nov 19)
-* Continue Android programming
+* Continue Android programming - map view, API connection, geolocation
 * Continue working on the build system
-* Continue to prepare for the presentation video
 * Project plan
 * Prepare for demonstration in class
 * Allocate tasks
@@ -103,18 +101,50 @@
 
 9th week (Nov 20 - Nov 26)
 this week's goal: to be done with environment settings
+* Continue Android programming
+* Continue working on the build system
+* Implement CRUD API
+* Edit API to match the Android app
+* Web app programming
+* MySQL Database connection
+* Prepare for presentation video - discuss ideas and develop outlines
+* Weekly Discord meeting
 
 -------------------------------------------------------------------------
 
 10th week (Nov 27 - Dec 3)
 this week's goal: to be done with the application
+* Continue Android programming - optimizing UI, adjusting and testing features
+* Continue working on the build system - fix deployment error
+* Continue to prepare for the presentation video - write a wiki page
+* Continue web app programming
+* Swagger management
+* Adjust API to MySQL database
+* GDPR policy - research
+* Internationalization
 
 -------------------------------------------------------------------------
 
 11th week (Dec 4 - Dec 10)
-this week's goal: focus on testing / monitoring and documentation
+this week's goal: focus on testing/monitoring and documentation
+* Continue Android programming - optimizing UI, adjusting and testing features
+* Continue working on the build system - fix deployment error
+* Continue to prepare for the presentation video - create PowerPoint slides
+* Continue web app programming
+* Continue Swagger management - fix error
+* Continue GDPR policy - implement in Web app
+* Continue internationalization
+* Start monitoring and testing
 
 -------------------------------------------------------------------------
 
 12th - final week (Dec 11 - Dec 15)
-this week's goal: work on presentation video
+this week's goal: work on a presentation video
+* Continue Android programming - final brush up on features
+* Continue to prepare for the presentation video - record and edit video clips
+* Continue web app programming - final brush-up
+* Continue internationalization - implement in web app
+* Continue monitoring and testing - to implement the presentation video
+* Final GitHub project update
+* Final documentation/wiki update
+* Submission

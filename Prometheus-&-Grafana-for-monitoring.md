@@ -82,7 +82,7 @@ server {
 ```
 Grafana is accessible on: https://com619-devops.uksouth.cloudapp.azure.com/grafana.
 Authentification has been set up with username and password to access to Grafana.
-Username: Admin
+Username: Admin / 
 Password: M0zz4r3ll4
 
 2. Add Prometheus as a data source in Grafana.
